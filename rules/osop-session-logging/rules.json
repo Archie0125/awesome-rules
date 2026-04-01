@@ -1,0 +1,7 @@
+{
+  "name": "osop-session-logging",
+  "description": "Generate structured OSOP session logs after multi-step AI coding tasks for auditability and replay",
+  "version": "0.0.1",
+  "author": "OSOP Contributors",
+  "tags": ["workflow", "logging", "audit", "session-log", "osop", "observability"]
+}

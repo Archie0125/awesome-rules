@@ -16,6 +16,7 @@ Rules are more than just suggestions; they’re essential building blocks that s
 - [Performance](./rules/performance)
 - [Security](./rules/security)
 - [Task Management](./rules/task-management/)
+- [OSOP Session Logging](./rules/osop-session-logging)
 
 ### Language Specific
 - [Erlang](./rules/erlang)
